@@ -1,0 +1,1020 @@
+[
+ {
+  "model": "equipment.site",
+  "pk": 1,
+  "fields": {
+   "name": "Ikeja Tower",
+   "location": "Lagos"
+  }
+ },
+ {
+  "model": "equipment.site",
+  "pk": 2,
+  "fields": {
+   "name": "Wuse Branch",
+   "location": "Abuja"
+  }
+ },
+ {
+  "model": "equipment.generator",
+  "pk": 1,
+  "fields": {
+   "site": 1,
+   "name": "GEN-A 100kVA",
+   "tank_capacity_litres": "400.00",
+   "low_fuel_threshold_pct": 20
+  }
+ },
+ {
+  "model": "equipment.generator",
+  "pk": 2,
+  "fields": {
+   "site": 1,
+   "name": "GEN-B 60kVA",
+   "tank_capacity_litres": "250.00",
+   "low_fuel_threshold_pct": 25
+  }
+ },
+ {
+  "model": "equipment.generator",
+  "pk": 3,
+  "fields": {
+   "site": 2,
+   "name": "GEN-C 40kVA",
+   "tank_capacity_litres": "200.00",
+   "low_fuel_threshold_pct": 20
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 1,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T00:00:00Z",
+   "level_litres": "380.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 2,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T01:00:00Z",
+   "level_litres": "370.10"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 3,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T02:00:00Z",
+   "level_litres": "359.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 4,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T03:00:00Z",
+   "level_litres": "350.30"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 5,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T04:00:00Z",
+   "level_litres": "340.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 6,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T05:00:00Z",
+   "level_litres": "330.10"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 7,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T06:00:00Z",
+   "level_litres": "320.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 8,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T07:00:00Z",
+   "level_litres": "310.70"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 9,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T08:00:00Z",
+   "level_litres": "300.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 10,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T09:00:00Z",
+   "level_litres": "290.90"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 11,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T10:00:00Z",
+   "level_litres": "281.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 12,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T11:00:00Z",
+   "level_litres": "270.70"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 13,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T12:00:00Z",
+   "level_litres": "261.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 14,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T13:00:00Z",
+   "level_litres": "251.30"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 15,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T14:00:00Z",
+   "level_litres": "241.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 16,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T15:00:00Z",
+   "level_litres": "231.50"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 17,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T16:00:00Z",
+   "level_litres": "221.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 18,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T17:00:00Z",
+   "level_litres": "211.30"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 19,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T18:00:00Z",
+   "level_litres": "201.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 20,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T19:00:00Z",
+   "level_litres": "191.90"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 21,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T20:00:00Z",
+   "level_litres": "390.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 22,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T21:00:00Z",
+   "level_litres": "380.50"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 23,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T22:00:00Z",
+   "level_litres": "370.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 24,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-01T23:00:00Z",
+   "level_litres": "360.30"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 25,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T00:00:00Z",
+   "level_litres": "350.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 26,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T01:00:00Z",
+   "level_litres": "340.90"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 27,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T02:00:00Z",
+   "level_litres": "330.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 28,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T03:00:00Z",
+   "level_litres": "321.10"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 29,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T04:00:00Z",
+   "level_litres": "311.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 30,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T05:00:00Z",
+   "level_litres": "300.90"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 31,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T06:00:00Z",
+   "level_litres": "291.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 32,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T07:00:00Z",
+   "level_litres": "281.50"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 33,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T08:00:00Z",
+   "level_litres": "271.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 34,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T09:00:00Z",
+   "level_litres": "261.70"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 35,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T10:00:00Z",
+   "level_litres": "251.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 36,
+  "fields": {
+   "generator": 1,
+   "recorded_at": "2026-12-02T11:00:00Z",
+   "level_litres": "241.50"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 37,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T00:00:00Z",
+   "level_litres": "240.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 38,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T01:00:00Z",
+   "level_litres": "236.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 39,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T02:00:00Z",
+   "level_litres": "232.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 40,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T03:00:00Z",
+   "level_litres": "229.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 41,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T04:00:00Z",
+   "level_litres": "226.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 42,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T05:00:00Z",
+   "level_litres": "222.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 43,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T06:00:00Z",
+   "level_litres": "219.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 44,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T07:00:00Z",
+   "level_litres": "216.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 45,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T08:00:00Z",
+   "level_litres": "212.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 46,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T09:00:00Z",
+   "level_litres": "209.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 47,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T10:00:00Z",
+   "level_litres": "206.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 48,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T11:00:00Z",
+   "level_litres": "202.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 49,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T12:00:00Z",
+   "level_litres": "199.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 50,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T13:00:00Z",
+   "level_litres": "195.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 51,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T14:00:00Z",
+   "level_litres": "122.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 52,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T15:00:00Z",
+   "level_litres": "119.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 53,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T16:00:00Z",
+   "level_litres": "115.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 54,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T17:00:00Z",
+   "level_litres": "111.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 55,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T18:00:00Z",
+   "level_litres": "108.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 56,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T19:00:00Z",
+   "level_litres": "105.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 57,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T20:00:00Z",
+   "level_litres": "101.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 58,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T21:00:00Z",
+   "level_litres": "98.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 59,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T22:00:00Z",
+   "level_litres": "95.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 60,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-01T23:00:00Z",
+   "level_litres": "91.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 61,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T00:00:00Z",
+   "level_litres": "88.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 62,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T01:00:00Z",
+   "level_litres": "85.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 63,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T02:00:00Z",
+   "level_litres": "81.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 64,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T03:00:00Z",
+   "level_litres": "78.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 65,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T04:00:00Z",
+   "level_litres": "74.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 66,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T05:00:00Z",
+   "level_litres": "71.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 67,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T06:00:00Z",
+   "level_litres": "68.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 68,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T07:00:00Z",
+   "level_litres": "64.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 69,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T08:00:00Z",
+   "level_litres": "60.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 70,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T09:00:00Z",
+   "level_litres": "57.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 71,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T10:00:00Z",
+   "level_litres": "54.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 72,
+  "fields": {
+   "generator": 2,
+   "recorded_at": "2026-12-02T11:00:00Z",
+   "level_litres": "50.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 73,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T00:00:00Z",
+   "level_litres": "190.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 74,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T01:00:00Z",
+   "level_litres": "187.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 75,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T02:00:00Z",
+   "level_litres": "184.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 76,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T03:00:00Z",
+   "level_litres": "182.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 77,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T04:00:00Z",
+   "level_litres": "180.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 78,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T05:00:00Z",
+   "level_litres": "177.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 79,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T06:00:00Z",
+   "level_litres": "175.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 80,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T07:00:00Z",
+   "level_litres": "173.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 81,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T08:00:00Z",
+   "level_litres": "170.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 82,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T09:00:00Z",
+   "level_litres": "168.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 83,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T10:00:00Z",
+   "level_litres": "166.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 84,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T11:00:00Z",
+   "level_litres": "163.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 85,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T12:00:00Z",
+   "level_litres": "161.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 86,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T13:00:00Z",
+   "level_litres": "158.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 87,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T14:00:00Z",
+   "level_litres": "156.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 88,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T15:00:00Z",
+   "level_litres": "154.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 89,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T16:00:00Z",
+   "level_litres": "151.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 90,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T17:00:00Z",
+   "level_litres": "148.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 91,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T18:00:00Z",
+   "level_litres": "146.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 92,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T19:00:00Z",
+   "level_litres": "144.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 93,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T20:00:00Z",
+   "level_litres": "141.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 94,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T21:00:00Z",
+   "level_litres": "139.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 95,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T22:00:00Z",
+   "level_litres": "137.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 96,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-01T23:00:00Z",
+   "level_litres": "134.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 97,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T00:00:00Z",
+   "level_litres": "132.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 98,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T01:00:00Z",
+   "level_litres": "130.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 99,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T02:00:00Z",
+   "level_litres": "127.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 100,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T03:00:00Z",
+   "level_litres": "125.20"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 101,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T04:00:00Z",
+   "level_litres": "122.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 102,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T05:00:00Z",
+   "level_litres": "120.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 103,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T06:00:00Z",
+   "level_litres": "118.00"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 104,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T07:00:00Z",
+   "level_litres": "115.60"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 105,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T08:00:00Z",
+   "level_litres": "112.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 106,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T09:00:00Z",
+   "level_litres": "110.80"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 107,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T10:00:00Z",
+   "level_litres": "108.40"
+  }
+ },
+ {
+  "model": "fuel.fuelreading",
+  "pk": 108,
+  "fields": {
+   "generator": 3,
+   "recorded_at": "2026-12-02T11:00:00Z",
+   "level_litres": "105.60"
+  }
+ }
+]
